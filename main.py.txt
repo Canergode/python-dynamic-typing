@@ -1,0 +1,11 @@
+# Python variables are dynamically typed
+# The same variable can hold different types 
+
+x = 10 # x is an integer
+print(type(x))
+
+x = "Hello" # Now x is a string 
+print(type(x))
+
+x = 3.14 # Now x is a float 
+print(type(x))
